@@ -193,13 +193,13 @@
                     <imageManagement>
                         <image>
                             <repository>${dockerHubPublic}/cafapi/oraclelinux-jre21</repository>
-                            <tag>2.4.4</tag>
-                            <digest>sha256:a864a141b965aec4ac44b5a5e4191264117cc767026dd190247106352ecdc8c7</digest>
+                            <tag>2.4.6</tag>
+                            <digest>sha256:eaed32417b0fa7eb7fb1d053f24f9e165e9290fed773bca833c8002bdc69349f</digest>
                         </image>
                         <image>
                             <repository>${dockerHubPublic}/cafapi/oraclelinux-jre25</repository>
-                            <tag>2.4.4</tag>
-                            <digest>sha256:a33595886f21e1398119613a3339d3f5245889e4bef8e338d38ba9e4e6cee90f</digest>
+                            <tag>2.4.6</tag>
+                            <digest>sha256:91907ccb8f9400c10aa3b625f7ba3610707d5e707fe8907f5ee4c0b6af6f9b50</digest>
                         </image>
                         <image>
                             <repository>${dockerHubPublic}/library/oraclelinux</repository>
